@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "model": "Oko + Lupa (opencode) + GPT-6.2 Sol",
+  "system_type": "agent",
+  "submitter": {
+    "name": "Bart Tyrpien",
+    "organization": "Independent",
+    "github": "https://github.com/bartlomein"
+  },
+  "evaluation": {
+    "dataset": "EuniAI/ContextBench (GitHub) data/contextbench_verified.parquet, the 500 tasks of data/selected_500_instances.csv",
+    "dataset_revision": "1436c28a8eb95496da4ea69ad458b9f8a8eb7d61",
+    "split": "Verified 174 + Multi 156 + Poly 116 + Pro 54",
+    "instance_count": 500,
+    "evaluator_commit": "1436c28a8eb95496da4ea69ad458b9f8a8eb7d61",
+    "command": "python -m contextbench.evaluate --gold data/contextbench_verified.parquet --pred cb_preds.jsonl --cache ./repos --out eval_final.jsonl"
+  }
+}
